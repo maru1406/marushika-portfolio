@@ -12,9 +12,9 @@ const skills: [string, string[]][] = [
 const projects = [
   {
     n: "01",
-    title: "AI-Based Rainfall Forecasting over Telangana",
-    desc: "Research-oriented work on historical meteorological data, data preprocessing, spatial analysis and machine learning approaches for rainfall forecasting.",
-    tags: ["Python", "Machine Learning", "NetCDF", "GeoPandas"],
+    title: "Assessment of Extreme Rainfall Variability & GraphCast Forecasting over Telangana",
+    desc: "Research-oriented work on historical meteorological data, data preprocessing, spatial analysis and machine learning approaches for extreme-rainfall variability and forecasting.",
+    tags: ["Python", "Machine Learning", "GraphCast", "ERA5", "IMD", "NetCDF", "GeoPandas"],
     href: "#contact",
   },
   {
